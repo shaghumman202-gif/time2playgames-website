@@ -1,5 +1,7 @@
 ##Admob
 google.com, pub-5965743010469791, DIRECT, f08c47fec0942fa0
+##Pangle
+pangleglobal.com, 5044163, DIRECT
 ##Unity
 taurusx.com, 70097, RESELLER
 copper6.com, 766114, RESELLER
